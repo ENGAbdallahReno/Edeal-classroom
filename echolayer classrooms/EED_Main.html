@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EchoLayer — Intelligent Audio Layering for Inclusive Classrooms</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="EED_Main.css" />
+</head>
+<body class="fluent-bg antialiased selection:bg-blue-100 selection:text-blue-800">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#overview" class="flex items-center gap-2.5">
+        <div class="brand-logo-bg flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-azure-500 to-tealwave-500 text-white shadow-sm">
+          <svg width="20" height="20" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M12 3v18M8 7v10M16 7v10M4 10v4M20 10v4" />
+          </svg>
+        </div>
+        <span class="text-lg font-bold tracking-tight text-slate-900">EchoLayer</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#overview" class="text-azure-500 font-semibold transition hover:text-azure-600">Overview</a>
+        <a href="#about-research" class="transition hover:text-slate-900">About &amp; Research</a>
+        <a href="#how-it-works" class="transition hover:text-slate-900">How It Works</a>
+        <a href="#imagine-cup" class="transition hover:text-slate-900">Imagine Cup</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <div class="hidden sm:flex items-center gap-1.5 rounded-lg border border-amberprio-soft bg-amberprio-50 px-3 py-1.5 text-xs font-semibold text-amberprio-600">
+          <span class="h-2 w-2 rounded-full bg-amberprio-500 animate-pulse"></span>
+          <span>Teacher Voice Always On Top</span>
+        </div>
+        <a href="demo.html" class="rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 shadow-sm transition hover:border-blue-500 hover:text-blue-600">
+          Try Demo
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden rounded-lg border border-slate-200 p-2 text-slate-600 hover:bg-slate-50">
+          <svg width="20" height="20" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-100 bg-white px-4 py-3 md:hidden">
+      <div class="flex flex-col gap-2 text-sm font-medium text-slate-700">
+        <a href="#overview" class="rounded-lg px-3 py-2 hover:bg-slate-50">Overview</a>
+        <a href="#about-research" class="rounded-lg px-3 py-2 hover:bg-slate-50">About &amp; Research</a>
+        <a href="#how-it-works" class="rounded-lg px-3 py-2 hover:bg-slate-50">How It Works</a>
+        <a href="#imagine-cup" class="rounded-lg px-3 py-2 hover:bg-slate-50">Imagine Cup</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="overview" class="relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+
+        <div class="lg:col-span-5 space-y-6">
+          <div class="inline-flex items-center gap-2 rounded-full border border-azure-soft bg-azure-50 px-3.5 py-1 text-xs font-semibold text-azure-600">
+            <span>Microsoft Imagine Cup 2026</span>
+            <span class="opacity-40">&bull;</span>
+            <span>AOU Student Innovation</span>
+          </div>
+
+          <h1 class="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl leading-[1.12]">
+            Intelligent Audio Layering for Inclusive Classrooms.
+          </h1>
+
+          <p class="text-base leading-relaxed text-slate-600 sm:text-lg">
+            EchoLayer lets students speak simultaneously during live lectures without acoustic chaos—automatically keeping the <strong class="font-semibold text-slate-800">teacher's voice on top</strong> while attenuating peer channels based on each student's selected interests.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="demo.html" class="inline-flex items-center gap-2 rounded-xl bg-azure-500 px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-azure-600">
+              <span>Launch EchoLayer</span>
+              <svg width="16" height="16" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <button id="open-walkthrough-btn" type="button" class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50">
+              <svg width="16" height="16" class="h-4 w-4 text-azure-500" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              <span>Watch Overview Walkthrough</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Live Mixer Card -->
+        <div id="live-mixer" class="lg:col-span-7">
+          <div class="glass-card rounded-2xl p-5 sm:p-6">
+            <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-amberprio-50 border border-amberprio-soft px-3 py-1 text-xs font-semibold text-amberprio-600">
+                  <span class="h-2 w-2 rounded-full bg-amberprio-500"></span>
+                  Teacher Spotlight: <span id="spotlight-state">Active</span>
+                </span>
+                <span id="ducking-badge" class="hidden items-center gap-1 rounded-full bg-tealwave-50 border border-tealwave-soft px-2.5 py-1 text-[11px] font-medium text-tealwave-600">
+                  Auto-Ducking Peers (-14 dB)
+                </span>
+              </div>
+
+              <button id="toggle-teacher-speaking" type="button" class="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-slate-800">
+                <span id="teacher-speak-dot" class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                <span id="teacher-speak-label">Simulate Teacher Speaking</span>
+              </button>
+            </div>
+
+            <div class="grid items-center gap-4 md:grid-cols-12">
+              <div class="md:col-span-5 space-y-2.5" id="student-channels-container"></div>
+
+              <div class="md:col-span-4 flex flex-col items-center">
+                <div class="w-full rounded-xl border-2 border-tealwave-soft bg-white p-3.5 shadow-sm">
+                  <div class="flex items-center gap-2.5">
+                    <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-amberprio-100 text-amberprio-600 font-bold text-sm">
+                      TR
+                    </div>
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-slate-900 truncate">Teacher Audio</div>
+                      <div class="text-[11px] font-medium text-tealwave-600">Live Priority Mixer</div>
+                    </div>
+                  </div>
+                  <div class="mt-3 flex items-center gap-2">
+                    <span class="text-[11px] font-semibold text-slate-500">Gain</span>
+                    <input id="teacher-gain-slider" type="range" min="70" max="100" value="100" class="mixer-slider teacher-slider w-full" aria-label="Teacher audio priority gain" />
+                    <span id="teacher-gain-val" class="w-9 text-right text-xs font-bold text-amberprio-600">100%</span>
+                  </div>
+                </div>
+                <div class="mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-slate-50 border border-slate-200 px-3 py-1 text-[11px] font-medium text-slate-600">
+                  <span class="h-2 w-2 rounded-full bg-amberprio-500"></span>
+                  Teacher Spotlight: Clarity Amplified
+                </div>
+              </div>
+
+              <div class="md:col-span-3">
+                <div class="rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm text-center">
+                  <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Your Mix Output</div>
+                  <div class="my-3 flex h-16 items-end justify-center gap-1.5" id="output-bars"></div>
+                  <div class="flex items-center justify-between text-[11px] font-medium text-slate-500 border-t border-slate-100 pt-2">
+                    <span>Clarity</span>
+                    <span id="clarity-score" class="font-bold text-tealwave-600">98%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p class="mt-4 text-center text-xs text-slate-500">
+              Interactive preview: Toggle peer channels or drag sliders to see how <strong class="text-slate-700">EchoLayer</strong> isolates preferred voices while keeping the teacher dominant.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About the Project & Research Background Section -->
+  <section id="about-research" class="border-t border-slate-200/80 bg-white py-16 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-10 lg:grid-cols-12 lg:items-start">
+
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-azure-500">Project Documentation</span>
+            <h2 class="mt-1 text-3xl font-extrabold tracking-tight text-slate-900">
+              About the Project &amp; Research Background
+            </h2>
+            <p class="mt-2 text-base text-slate-600">
+              Addressing acoustic overload and voice interference in collaborative and hybrid lecture environments.
+            </p>
+          </div>
+
+          <!-- EDITABLE BLOCK 1: Research Problem -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 transition hover:border-blue-300">
+            <div class="flex items-start gap-4">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-rose-100 text-rose-600">
+                <svg width="20" height="20" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M5.07 19h13.86c1.54 0 2.5-1.67 1.73-3L13.73 4c-.77-1.33-2.69-1.33-3.46 0L3.34 16c-.77 1.33.19 3 1.73 3z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-slate-900">1. The Research Problem</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+                  In interactive lectures and online/hybrid classrooms, simultaneous student discussions create severe acoustic overlap (the "cocktail party effect"). Traditional conferencing tools treat all active microphones equally, causing background chatter to mask the instructor's voice and preventing peers from collaborating quietly without disrupting the entire class.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- EDITABLE BLOCK 2: Priority Audio Architecture -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 transition hover:border-blue-300">
+            <div class="flex items-start gap-4">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-azure-100 text-azure-600">
+                <svg width="20" height="20" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-slate-900">2. Interest-Based Priority Mixing</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+                  EchoLayer introduces a hierarchical audio routing engine. The lecturer's channel holds permanent top priority, while every other participant's audio gain is dynamically scaled according to mutual interest tags, study-group proximity, and real-time speech activity—ensuring zero cross-talk and crystal-clear comprehension.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- EDITABLE BLOCK 3: Research Objectives & Impact -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 transition hover:border-blue-300">
+            <div class="flex items-start gap-4">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-tealwave-100 text-tealwave-600">
+                <svg width="20" height="20" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-slate-900">3. Expected Academic Impact</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+                  Designed for inclusive education, EchoLayer reduces cognitive load for students with auditory processing difficulties or attention challenges, while enabling real-time peer Q&amp;A during large university lectures.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 lg:sticky lg:top-24">
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h3 class="text-lg font-bold text-slate-900">Problem vs. Solution</h3>
+            <p class="mt-1 text-xs text-slate-500">Visualizing multi-speaker signal separation in real time</p>
+
+            <div class="mt-5 space-y-4">
+              <div class="rounded-xl border border-rose-200 bg-rose-50/50 p-4">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold text-rose-600 uppercase tracking-wide">The Problem</span>
+                  <span class="text-[11px] font-medium text-rose-500">Unfiltered Clutter</span>
+                </div>
+                <p class="mt-1 text-xs text-slate-600">All voices compete at equal gain, drowning out the lecturer.</p>
+                <svg width="300" height="48" class="mt-3 h-12 w-full" viewBox="0 0 300 48" fill="none">
+                  <path d="M0 24 Q 15 4, 30 24 T 60 24 T 90 24 T 120 24 T 150 24 T 180 24 T 210 24 T 240 24 T 270 24 T 300 24" stroke="#F43F5E" stroke-width="2" opacity="0.7" />
+                  <path d="M0 24 Q 10 44, 25 24 T 55 24 T 85 24 T 115 24 T 145 24 T 175 24 T 205 24 T 235 24 T 265 24 T 300 24" stroke="#94A3B8" stroke-width="1.8" opacity="0.8" />
+                  <path d="M0 24 Q 20 8, 40 24 T 80 24 T 120 24 T 160 24 T 200 24 T 240 24 T 280 24 T 300 24" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3 3" />
+                </svg>
+              </div>
+
+              <div class="rounded-xl border border-tealwave-soft bg-tealwave-50 p-4">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold text-tealwave-600 uppercase tracking-wide">The EchoLayer Solution</span>
+                  <span class="text-[11px] font-semibold text-amberprio-600">Priority Layering</span>
+                </div>
+                <p class="mt-1 text-xs text-slate-600">Teacher channel stays crisp; non-relevant chatter is attenuated.</p>
+                <svg width="300" height="48" class="mt-3 h-12 w-full" viewBox="0 0 300 48" fill="none">
+                  <path d="M0 24 Q 18 2, 36 24 T 72 24 T 108 24 T 144 24 T 180 24 T 216 24 T 252 24 T 288 24 L 300 24" stroke="#F59E0B" stroke-width="2.6" />
+                  <path d="M0 24 Q 18 17, 36 24 T 72 24 T 108 24 T 144 24 T 180 24 T 216 24 T 252 24 T 288 24 L 300 24" stroke="#0D9488" stroke-width="1.8" opacity="0.85" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="py-16 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-wider text-azure-500">Workflow</span>
+        <h2 class="mt-1 text-3xl font-extrabold tracking-tight text-slate-900">How EchoLayer Prioritizes Sound</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600">Three automated layers that keep every student focused without muting collaboration.</p>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-amberprio-100 text-sm font-bold text-amberprio-600">01</div>
+          <h3 class="mt-4 text-lg font-bold text-slate-900">Teacher Priority Lock</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            The instructor's stream is pinned to Layer 1 with automatic ducking, ensuring key explanations are always heard clearly above any discussion.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-azure-100 text-sm font-bold text-azure-600">02</div>
+          <h3 class="mt-4 text-lg font-bold text-slate-900">Interest-Based Filtering</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Students select peers or study groups they want to hear. Relevant classmates remain audible at comfortable levels while unrelated voices fade down.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-tealwave-100 text-sm font-bold text-tealwave-600">03</div>
+          <h3 class="mt-4 text-lg font-bold text-slate-900">Overlap-Free Mixing</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Everyone can speak at the same time during active exercises without creating noise clutter or interrupting the lecture flow.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Imagine Cup & Team Section -->
+  <section id="imagine-cup" class="border-t border-slate-200/80 bg-white py-14">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="imagine-cup-banner rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-azure-600">
+            <span class="h-2 w-2 rounded-full bg-azure-500"></span>
+            Microsoft Imagine Cup 2026 &bull; Arab Open University (AOU)
+          </div>
+          <h2 class="text-2xl font-extrabold text-slate-900">Built by Year-2 Computer Science Students</h2>
+          <p class="text-sm text-slate-600">
+            Project Team: <strong class="text-slate-800">[Your Name]</strong> (Project Lead &amp; Audio Architecture) &bull; <strong class="text-slate-800">[Teammate Name]</strong> (Frontend &amp; UX) &bull; <strong class="text-slate-800">[Teammate Name]</strong> (AI &amp; Signal Processing).
+          </p>
+        </div>
+        <a href="#overview" class="shrink-0 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-800">
+          Back to Top
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-slate-50 py-6">
+    <div class="mx-auto flex max-w-7xl flex-col sm:flex-row items-center justify-between gap-3 px-4 text-xs text-slate-500 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-2 font-medium text-slate-600">
+        <span>EchoLayer</span>
+        <span>&bull;</span>
+        <span>Microsoft Imagine Cup 2026 Competitor</span>
+      </div>
+      <div>Arab Open University (AOU) &mdash; Inclusive Classroom Audio Research</div>
+    </div>
+  </footer>
+
+  <!-- Overview Walkthrough Modal -->
+  <div id="walkthrough-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-lg rounded-2xl bg-white p-6 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold text-slate-900">How EchoLayer Works in 10 Seconds</h3>
+        <button id="close-walkthrough-btn" type="button" class="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-600" aria-label="Close modal">
+          <svg width="20" height="20" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="mt-4 space-y-3 text-sm text-slate-600">
+        <div class="rounded-xl bg-amberprio-50 p-3.5 border border-amberprio-soft">
+          <strong class="text-amberprio-600">Layer 1 (Teacher):</strong> Always amplified at 100% clarity. Never drowned out by student microphones.
+        </div>
+        <div class="rounded-xl bg-tealwave-50 p-3.5 border border-tealwave-soft">
+          <strong class="text-tealwave-600">Layer 2 (Selected Peers):</strong> Classmates you follow or share a study group with are mixed softly beside the lecture.
+        </div>
+        <div class="rounded-xl bg-slate-100 p-3.5 border border-slate-200">
+          <strong class="text-slate-700">Layer 3 (Other Voices):</strong> Automatically attenuated so you can focus without acoustic interference.
+        </div>
+      </div>
+      <div class="mt-5 flex justify-end">
+        <button id="modal-try-demo-btn" type="button" class="rounded-xl bg-azure-500 px-4 py-2 text-sm font-semibold text-white hover:bg-azure-600">
+          Try Interactive Mixer
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="EED_Main.js"></script>
+</body>
+</html>
