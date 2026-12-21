@@ -117,3 +117,71 @@ input[type="range"].mixer-slider::-webkit-slider-thumb:hover {
 input[type="range"].teacher-slider::-webkit-slider-thumb {
   border-color: #F59E0B;
 }
+
+
+.site-footer {
+  background-color: var(--teal-600);
+  color: #f9fafb;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+  text-align: center;
+  direction: rtl;
+  border-radius: 16px 16px 0 0;
+}
+
+.footer-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.footer-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1.3rem;
+  border-radius: 8px;
+  background-color: #1f2937;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: 1px solid #374151;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.social-btn:hover {
+  transform: translateY(-2px);
+}
+
+.social-btn.linkedin:hover {
+  background-color: #0a66c2;
+  border-color: #0a66c2;
+}
+
+.social-btn.whatsapp:hover {
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+
+.social-btn.github:hover {
+  background-color: #374151;
+  border-color: #6b7280;
+}
+
+.social-btn.gmail:hover {
+  background-color: #dc2626;
+  border-color: #dc2626;
+}
